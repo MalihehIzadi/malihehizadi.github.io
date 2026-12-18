@@ -20,17 +20,6 @@ profile_groups:
   - headline: "PhD Students (Chronological order)"
     profiles:
       - align: right
-        name: Ali Al-kaswan
-        website: https://aalkaswan.github.io/
-        image: people/aalkaswan.jpg
-        content:
-        author_keyword: aalkaswan
-        image_circular: false
-        more_info: >
-          <p>PhD candidate (2022)</p>
-          <p>Former Msc student</p>
-          <p>Security <-> LLMs</p>
-      - align: right
         name: Jonathan Katzy
         website: https://jkatzy.nl/
         image: people/jkatzy.jpeg
@@ -50,16 +39,6 @@ profile_groups:
         more_info: >
           <p>PhD candidate (2024)</p>
           <p>Evaluation in LLMs</p>
-      - align: right
-        name: Agnia Sergeyuk
-        website: https://scholar.google.com/citations?user=EHnCIIwAAAAJ&hl=en
-        image: people/asergeyuk.jpg
-        content:
-        author_keyword: asergeyuk
-        image_circular: false # crops the image to make it circular
-        more_info: >
-          <p>PhD candidate (2024)</p>
-          <p>Human-AI Interaction in IDE</p>
       - align: right
         name: Daniele Cipollone
         website: https://scholar.google.com/citations?user=JWqRtYQAAAAJ&hl=en
@@ -159,6 +138,27 @@ profile_groups:
           <p>Next: S.Engineer @ Stema</p>
   - headline: "Alumni"
     profiles:
+      - align: right
+        name: Ali Al-kaswan
+        website: https://aalkaswan.github.io/
+        image: people/aalkaswan.jpg
+        content:
+        author_keyword: aalkaswan
+        image_circular: false
+        more_info: >
+          <p>PhD graduate (2022-2026)</p>
+          <p>Former Msc student</p>
+          <p>Security <-> LLMs</p>
+      - align: right
+        name: Agnia Sergeyuk
+        website: https://scholar.google.com/citations?user=EHnCIIwAAAAJ&hl=en
+        image: people/asergeyuk.jpg
+        content:
+        author_keyword: asergeyuk
+        image_circular: false # crops the image to make it circular
+        more_info: >
+          <p>PhD graduate (2024-2026)</p>
+          <p>Human-AI Interaction in IDE</p>
       - align: right
         name: Ana Ţerna
         website: https://nl.linkedin.com/in/anaterna

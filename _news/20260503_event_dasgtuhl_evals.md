@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We succesfully organized the **Dagstuhl seminar** on [Evaluation of AI Models in Software Engineering](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26192).
+Succesfully organized the **Dagstuhl seminar** on [Evaluation of AI Models in Software Engineering](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26192).

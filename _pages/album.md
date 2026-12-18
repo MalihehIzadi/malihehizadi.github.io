@@ -65,11 +65,30 @@ nav_order: 5
 <div class="album">
   <div class="album-grid">
     <!-- Card  -->
+    <div class="album-card"><a href=''>
+      {% include figure.liquid loading="eager" path="assets/img/events/phd-grad-2026-ali.jpg" class="img-fluid rounded z-depth-1" %}
+      <div class="album-caption">PhD Graduation (Dr. Ali Al-kaswan)</div></a>
+    </div>
+    <!-- Card  -->
+    <div class="album-card"><a href=''>
+      {% include figure.liquid loading="eager" path="assets/img/events/phd-grad-2026-agnia.jpg" class="img-fluid rounded z-depth-1" %}
+      <div class="album-caption">PhD Graduation (Dr. Agnia Sergeyuk)</div></a>
+    </div>
+    <!-- Card  -->
+    <div class="album-card"><a href='https://neurips.cc/virtual/2026/loc/sydney/index.html'>
+      {% include figure.liquid loading="eager" path="assets/img/events/neurips2026-evals.jpg" class="img-fluid rounded z-depth-1" %}
+      <div class="album-caption">Attending NeurIPS 2026 (Sydney)</div></a>
+    </div>
+    <!-- Card  -->
+    <div class="album-card"><a href='https://shonan.nii.ac.jp/seminars/255/'>
+      {% include figure.liquid loading="eager" path="assets/img/events/shonan2026-refactoring.jpg" class="img-fluid rounded z-depth-1" %}
+      <div class="album-caption">Shonan seminar (future of refactoring)</div></a>
+    </div>
+    <!-- Card  -->
     <div class="album-card"><a href='https://www.ucl.ac.uk/crest/events/2026/sep/71st-crest-open-workshop-agentic-testing-and-verification'>
       {% include figure.liquid loading="eager" path="assets/img/events/crest2026_agents.jpg" class="img-fluid rounded z-depth-1" %}
       <div class="album-caption">Invited talk at CREST 2026 (Agents)</div></a>
     </div>
-    <!-- Card  -->
     <!-- Card  -->
     <div class="album-card"><a href='https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26192'>
       {% include figure.liquid loading="eager" path="assets/img/events/dagstuhl2026_evals.jpeg" class="img-fluid rounded z-depth-1" %}
